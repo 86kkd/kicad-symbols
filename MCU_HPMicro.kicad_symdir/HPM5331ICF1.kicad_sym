@@ -1,0 +1,1492 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "kicad-library-utils")
+	(generator_version "20251024")
+	(symbol "HPM5331ICF1"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at -27.94 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "HPM5331ICF1"
+			(at -27.94 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_QFP:LQFP-64_10x10mm_P0.5mm"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.hpmicro.com/Public/Uploads/uploadfile/files/20250205/HPM5300DSV011.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "32-bit RISC-V microcontroller, 480MHz, 1MB Flash, 288KB SRAM, USB HS, motor-control peripherals, LQFP-64"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "HPMicro RISC-V RV32 MCU USB motor control"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "*LQFP*10x10mm*P0.5mm*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "HPM5331ICF1_0_1"
+			(rectangle
+				(start -27.94 45.72)
+				(end 27.94 -45.72)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "HPM5331ICF1_1_1"
+			(pin input line
+				(at -30.48 35.56 0)
+				(length 2.54)
+				(name "RESETN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -30.48 33.02 0)
+				(length 2.54)
+				(name "WAKEUP"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -30.48 27.94 0)
+				(length 2.54)
+				(name "XTALI"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "48"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at -30.48 25.4 0)
+				(length 2.54)
+				(name "XTALO"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "49"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -30.48 20.32 0)
+				(length 2.54)
+				(name "PY00"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "28"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO_Y_00" bidirectional line)
+				(alternate "GPTMR3_COMP_0" output line)
+				(alternate "PIOC_PGPIO_Y_00" bidirectional line)
+				(alternate "PIOC_PTMR_COMP_0" output line)
+				(alternate "PIOC_PUART_TXD" output line)
+				(alternate "PIOC_SOC_GPIO_Y_00" bidirectional line)
+				(alternate "PWM0_FAULT_0" input line)
+				(alternate "PWM0_P_0" output line)
+				(alternate "PWM1_P_4" output line)
+				(alternate "UART0_TXD" output line)
+				(alternate "USB0_ID" bidirectional line)
+			)
+			(pin bidirectional line
+				(at -30.48 17.78 0)
+				(length 2.54)
+				(name "PY01"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "27"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "EWDG0_RST" output line)
+				(alternate "GPIO_Y_01" bidirectional line)
+				(alternate "GPTMR3_CAPT_0" input line)
+				(alternate "PIOC_PGPIO_Y_01" bidirectional line)
+				(alternate "PIOC_PTMR_COMP_1" output line)
+				(alternate "PIOC_PUART_RXD" input line)
+				(alternate "PIOC_SOC_GPIO_Y_01" bidirectional line)
+				(alternate "PWM0_FAULT_1" input line)
+				(alternate "PWM0_P_1" output line)
+				(alternate "PWM1_P_5" output line)
+				(alternate "UART0_RXD" input line)
+				(alternate "USB0_OC" input line)
+			)
+			(pin bidirectional line
+				(at -30.48 15.24 0)
+				(length 2.54)
+				(name "PY02"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "26"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP_COMP_0" output line)
+				(alternate "EWDG1_RST" output line)
+				(alternate "GPIO_Y_02" bidirectional line)
+				(alternate "GPTMR3_COMP_1" output line)
+				(alternate "I2C2_SCL" bidirectional line)
+				(alternate "PIOC_PGPIO_Y_02" bidirectional line)
+				(alternate "PIOC_PTMR_COMP_2" output line)
+				(alternate "PIOC_PUART_RTS" output line)
+				(alternate "PIOC_SOC_GPIO_Y_02" bidirectional line)
+				(alternate "PWM0_P_2" output line)
+				(alternate "PWM1_FAULT_0" input line)
+				(alternate "PWM1_P_6" output line)
+				(alternate "UART0_DE" output line)
+				(alternate "UART0_RTS" output line)
+				(alternate "USB0_PWR" output line)
+			)
+			(pin bidirectional line
+				(at -30.48 12.7 0)
+				(length 2.54)
+				(name "PY03"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP_COMP_1" output line)
+				(alternate "GPIO_Y_03" bidirectional line)
+				(alternate "GPTMR3_CAPT_1" input line)
+				(alternate "I2C2_SDA" bidirectional line)
+				(alternate "PIOC_PGPIO_Y_03" bidirectional line)
+				(alternate "PIOC_PTMR_COMP_3" output line)
+				(alternate "PIOC_PUART_CTS" input line)
+				(alternate "PIOC_SOC_GPIO_Y_03" bidirectional line)
+				(alternate "PWM0_P_3" output line)
+				(alternate "PWM1_FAULT_1" input line)
+				(alternate "PWM1_P_7" output line)
+				(alternate "UART0_CTS" input line)
+			)
+			(pin bidirectional line
+				(at -30.48 7.62 0)
+				(length 2.54)
+				(name "PB00"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "41"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP_COMP_0" output line)
+				(alternate "ADC0_DBG" input line)
+				(alternate "ADC0_IN15" input line)
+				(alternate "ADC1_IN15" input line)
+				(alternate "CMP0_INN7" input line)
+				(alternate "GPIO_B_00" bidirectional line)
+				(alternate "GPTMR1_COMP_0" output line)
+				(alternate "OPA0_OUT" output line)
+				(alternate "PWM0_P_0" output line)
+				(alternate "PWM1_FAULT_0" input line)
+				(alternate "TRGM0_P_04" bidirectional line)
+				(alternate "UART0_TXD" output line)
+			)
+			(pin bidirectional line
+				(at -30.48 5.08 0)
+				(length 2.54)
+				(name "PB01"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "40"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP_COMP_1" output line)
+				(alternate "ADC0_IN14" input line)
+				(alternate "ADC1_DBG" input line)
+				(alternate "ADC1_IN14" input line)
+				(alternate "CMP1_INN7" input line)
+				(alternate "GPIO_B_01" bidirectional line)
+				(alternate "GPTMR1_CAPT_0" input line)
+				(alternate "OPA1_OUT" output line)
+				(alternate "PWM0_P_1" output line)
+				(alternate "PWM1_FAULT_1" input line)
+				(alternate "TRGM0_P_05" bidirectional line)
+				(alternate "UART0_RXD" input line)
+			)
+			(pin bidirectional line
+				(at -30.48 0 0)
+				(length 2.54)
+				(name "PB08"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "36"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP_COMP_0" output line)
+				(alternate "ADC0_IN11" input line)
+				(alternate "ADC1_IN11" input line)
+				(alternate "CMP0_INN6" input line)
+				(alternate "CMP1_INN6" input line)
+				(alternate "DAC0_OUT" output line)
+				(alternate "GPIO_B_08" bidirectional line)
+				(alternate "GPTMR0_COMP_1" output line)
+				(alternate "I2C2_SCL" bidirectional line)
+				(alternate "OPA0_INP2" input line)
+				(alternate "OPA1_INP2" input line)
+				(alternate "PWM1_P_4" output line)
+				(alternate "QEI1_H1" input line)
+				(alternate "QEO1_A" output line)
+				(alternate "SEI1_DE" output line)
+				(alternate "SPI2_CS_2" bidirectional line)
+				(alternate "UART2_TXD" output line)
+				(alternate "USB0_ID" bidirectional line)
+			)
+			(pin bidirectional line
+				(at -30.48 -2.54 0)
+				(length 2.54)
+				(name "PB09"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "35"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP_COMP_1" output line)
+				(alternate "ADC0_IN1" input line)
+				(alternate "ADC1_IN1" input line)
+				(alternate "CMP0_INP6" input line)
+				(alternate "CMP1_INP6" input line)
+				(alternate "DAC1_OUT" output line)
+				(alternate "GPIO_B_09" bidirectional line)
+				(alternate "GPTMR0_CAPT_1" input line)
+				(alternate "I2C2_SDA" bidirectional line)
+				(alternate "OPA0_INN2" input line)
+				(alternate "OPA1_INN2" input line)
+				(alternate "PWM1_P_5" output line)
+				(alternate "QEI1_F" input line)
+				(alternate "QEO1_B" output line)
+				(alternate "SEI1_CK" output line)
+				(alternate "SPI2_CS_1" bidirectional line)
+				(alternate "UART2_RXD" input line)
+				(alternate "USB0_OC" input line)
+			)
+			(pin bidirectional line
+				(at -30.48 -5.08 0)
+				(length 2.54)
+				(name "PB10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "34"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP_COMP_0" output line)
+				(alternate "ADC0_IN2" input line)
+				(alternate "ADC1_IN2" input line)
+				(alternate "CMP0_INP4" input line)
+				(alternate "CMP1_INP4" input line)
+				(alternate "GPIO_B_10" bidirectional line)
+				(alternate "GPTMR0_COMP_2" output line)
+				(alternate "OPA0_INP3" input line)
+				(alternate "OPA1_INP3" input line)
+				(alternate "PWM1_P_6" output line)
+				(alternate "QEI0_H1" input line)
+				(alternate "QEO1_Z" output line)
+				(alternate "SEI1_TX" output line)
+				(alternate "SPI2_CS_0" bidirectional line)
+				(alternate "UART2_DE" output line)
+				(alternate "UART2_RTS" output line)
+				(alternate "USB0_PWR" output line)
+			)
+			(pin bidirectional line
+				(at -30.48 -7.62 0)
+				(length 2.54)
+				(name "PB11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "33"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP_COMP_1" output line)
+				(alternate "ADC0_IN3" input line)
+				(alternate "ADC1_IN3" input line)
+				(alternate "CMP0_INN4" input line)
+				(alternate "CMP1_INN4" input line)
+				(alternate "GPIO_B_11" bidirectional line)
+				(alternate "OPA0_INN3" input line)
+				(alternate "OPA1_INN3" input line)
+				(alternate "PWM1_P_7" output line)
+				(alternate "QEI0_F" input line)
+				(alternate "SEI1_RX" input line)
+				(alternate "SPI2_SCLK" bidirectional line)
+				(alternate "UART2_CTS" input line)
+			)
+			(pin bidirectional line
+				(at -30.48 -10.16 0)
+				(length 2.54)
+				(name "PB12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "32"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC0_IN4" input line)
+				(alternate "ADC1_IN4" input line)
+				(alternate "CMP0_INN2" input line)
+				(alternate "CMP1_INN2" input line)
+				(alternate "GPIO_B_12" bidirectional line)
+				(alternate "I2C3_SDA" bidirectional line)
+				(alternate "OPA1_INP0" input line)
+				(alternate "PWM1_FAULT_0" input line)
+				(alternate "PWM1_P_0" output line)
+				(alternate "QEI0_A" input line)
+				(alternate "QEO1_A" output line)
+				(alternate "SEI0_DE" output line)
+				(alternate "SPI2_MISO" bidirectional line)
+				(alternate "TRGM0_P_00" bidirectional line)
+				(alternate "UART3_CTS" input line)
+			)
+			(pin bidirectional line
+				(at -30.48 -12.7 0)
+				(length 2.54)
+				(name "PB13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "31"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC0_IN5" input line)
+				(alternate "ADC1_IN5" input line)
+				(alternate "CMP0_INP2" input line)
+				(alternate "CMP1_INP2" input line)
+				(alternate "GPIO_B_13" bidirectional line)
+				(alternate "GPTMR1_COMP_3" output line)
+				(alternate "I2C3_SCL" bidirectional line)
+				(alternate "OPA1_INN0" input line)
+				(alternate "PWM1_FAULT_1" input line)
+				(alternate "PWM1_P_1" output line)
+				(alternate "QEI0_B" input line)
+				(alternate "QEO1_B" output line)
+				(alternate "SEI0_CK" output line)
+				(alternate "SPI2_MOSI" bidirectional line)
+				(alternate "TRGM0_P_01" bidirectional line)
+				(alternate "UART3_DE" output line)
+				(alternate "UART3_RTS" output line)
+			)
+			(pin bidirectional line
+				(at -30.48 -15.24 0)
+				(length 2.54)
+				(name "PB14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "30"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC0_IN6" input line)
+				(alternate "ADC1_IN6" input line)
+				(alternate "CMP0_INN1" input line)
+				(alternate "CMP1_INN1" input line)
+				(alternate "GPIO_B_14" bidirectional line)
+				(alternate "OPA1_INP1" input line)
+				(alternate "PWM0_FAULT_0" input line)
+				(alternate "PWM1_P_2" output line)
+				(alternate "QEI0_Z" input line)
+				(alternate "QEO1_Z" output line)
+				(alternate "RDC0_EXC_P" output line)
+				(alternate "SEI0_TX" output line)
+				(alternate "SPI2_DAT2" bidirectional line)
+				(alternate "TRGM0_P_02" bidirectional line)
+				(alternate "UART3_RXD" input line)
+			)
+			(pin bidirectional line
+				(at -30.48 -17.78 0)
+				(length 2.54)
+				(name "PB15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "29"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC0_IN7" input line)
+				(alternate "ADC1_IN7" input line)
+				(alternate "CMP0_INP1" input line)
+				(alternate "CMP1_INP1" input line)
+				(alternate "GPIO_B_15" bidirectional line)
+				(alternate "GPTMR0_COMP_3" output line)
+				(alternate "OPA1_INN1" input line)
+				(alternate "PWM0_FAULT_1" input line)
+				(alternate "PWM1_P_3" output line)
+				(alternate "QEI0_H0" input line)
+				(alternate "RDC0_EXC_N" output line)
+				(alternate "SEI0_RX" input line)
+				(alternate "SPI2_DAT3" bidirectional line)
+				(alternate "TRGM0_P_03" bidirectional line)
+				(alternate "UART3_TXD" output line)
+			)
+			(pin power_in line
+				(at -10.16 48.26 270)
+				(length 2.54)
+				(name "VANA"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "44"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -7.62 48.26 270)
+				(length 2.54)
+				(name "VREFH"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "43"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 48.26 270)
+				(length 2.54)
+				(name "VPMC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "22"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -2.54 48.26 270)
+				(length 2.54)
+				(name "DCDC_IN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -2.54 -48.26 90)
+				(length 2.54)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "[6,13,23,38,46,59]"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 48.26 270)
+				(length 2.54)
+				(name "VIO_B01"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "37"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -48.26 90)
+				(length 2.54)
+				(name "VREFL"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "42"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 2.54 -48.26 90)
+				(length 2.54)
+				(name "DCDC_GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 10.16 48.26 270)
+				(length 2.54)
+				(name "VIO_B00"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "[7,47,60]"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 22.86 48.26 270)
+				(length 2.54)
+				(name "VDD_SOC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "[5,12,39,45,58]"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 30.48 35.56 180)
+				(length 2.54)
+				(name "DCDC_LP"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 30.48 33.02 180)
+				(length 2.54)
+				(name "VDD_PMCCAP"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 30.48 30.48 180)
+				(length 2.54)
+				(name "VDD_OTPCAP"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 30.48 25.4 180)
+				(length 2.54)
+				(name "PA00"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO_A_00" bidirectional line)
+				(alternate "GPTMR1_COMP_0" output line)
+				(alternate "PWM0_FAULT_0" input line)
+				(alternate "PWM1_FAULT_0" input line)
+				(alternate "PWM1_P_0" output line)
+				(alternate "SYSCTL_CLK_OBS_0" output line)
+				(alternate "TRGM0_P_00" bidirectional line)
+				(alternate "UART0_TXD" output line)
+			)
+			(pin bidirectional line
+				(at 30.48 22.86 180)
+				(length 2.54)
+				(name "PA01"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP_COMP_0" output line)
+				(alternate "GPIO_A_01" bidirectional line)
+				(alternate "GPTMR1_CAPT_0" input line)
+				(alternate "PWM0_FAULT_1" input line)
+				(alternate "PWM1_P_1" output line)
+				(alternate "SYSCTL_CLK_OBS_1" output line)
+				(alternate "TRGM0_P_01" bidirectional line)
+				(alternate "UART0_RXD" input line)
+			)
+			(pin bidirectional line
+				(at 30.48 20.32 180)
+				(length 2.54)
+				(name "PA02"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP_COMP_0" output line)
+				(alternate "ACMP_COMP_1" output line)
+				(alternate "ADC1_DBG" input line)
+				(alternate "BOOT_MODE0" input line)
+				(alternate "GPIO_A_02" bidirectional line)
+				(alternate "GPTMR1_COMP_1" output line)
+				(alternate "I2C0_SCL" bidirectional line)
+				(alternate "PWM1_P_2" output line)
+				(alternate "QEI1_F" input line)
+				(alternate "SYSCTL_CLK_OBS_2" output line)
+				(alternate "TRGM0_P_02" bidirectional line)
+				(alternate "UART0_DE" output line)
+				(alternate "UART0_RTS" output line)
+			)
+			(pin bidirectional line
+				(at 30.48 17.78 180)
+				(length 2.54)
+				(name "PA03"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP_COMP_1" output line)
+				(alternate "ADC0_DBG" input line)
+				(alternate "BOOT_MODE1" input line)
+				(alternate "GPIO_A_03" bidirectional line)
+				(alternate "GPTMR1_CAPT_1" input line)
+				(alternate "I2C0_SDA" bidirectional line)
+				(alternate "PWM1_FAULT_1" input line)
+				(alternate "PWM1_P_3" output line)
+				(alternate "QEI1_H1" input line)
+				(alternate "SPI3_CS_3" bidirectional line)
+				(alternate "SYSCTL_CLK_OBS_3" output line)
+				(alternate "TRGM0_P_03" bidirectional line)
+				(alternate "UART0_CTS" input line)
+			)
+			(pin bidirectional line
+				(at 30.48 15.24 180)
+				(length 2.54)
+				(name "PA04"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "64"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO_A_04" bidirectional line)
+				(alternate "JTAG_TDO" output line)
+				(alternate "PWM0_P_0" output line)
+				(alternate "PWM1_P_4" output line)
+				(alternate "QEI1_A" input line)
+				(alternate "QEO1_A" output line)
+				(alternate "RDC0_EXC_P" output line)
+				(alternate "SEI1_DE" output line)
+				(alternate "SPI0_CS_0" bidirectional line)
+				(alternate "TRGM0_P_04" bidirectional line)
+				(alternate "UART1_CTS" input line)
+			)
+			(pin bidirectional line
+				(at 30.48 12.7 180)
+				(length 2.54)
+				(name "PA05"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "63"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO_A_05" bidirectional line)
+				(alternate "GPTMR1_COMP_2" output line)
+				(alternate "JTAG_TDI" input line)
+				(alternate "PWM0_P_1" output line)
+				(alternate "PWM1_P_5" output line)
+				(alternate "QEI1_B" input line)
+				(alternate "QEO1_B" output line)
+				(alternate "RDC0_EXC_N" output line)
+				(alternate "SEI1_CK" output line)
+				(alternate "SPI0_SCLK" bidirectional line)
+				(alternate "TRGM0_P_05" bidirectional line)
+				(alternate "UART1_DE" output line)
+				(alternate "UART1_RTS" output line)
+			)
+			(pin bidirectional line
+				(at 30.48 10.16 180)
+				(length 2.54)
+				(name "PA06"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "62"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO_A_06" bidirectional line)
+				(alternate "GPTMR0_CAPT_0" input line)
+				(alternate "I2C1_SDA" bidirectional line)
+				(alternate "JTAG_TCK" input line)
+				(alternate "PWM0_P_2" output line)
+				(alternate "PWM1_P_6" output line)
+				(alternate "QEI1_Z" input line)
+				(alternate "QEO1_Z" output line)
+				(alternate "SEI1_TX" output line)
+				(alternate "SPI0_MISO" bidirectional line)
+				(alternate "TRGM0_P_06" bidirectional line)
+				(alternate "UART1_RXD" input line)
+			)
+			(pin bidirectional line
+				(at 30.48 7.62 180)
+				(length 2.54)
+				(name "PA07"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "61"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO_A_07" bidirectional line)
+				(alternate "GPTMR0_COMP_0" output line)
+				(alternate "I2C1_SCL" bidirectional line)
+				(alternate "JTAG_TMS" input line)
+				(alternate "PWM0_P_3" output line)
+				(alternate "PWM1_P_7" output line)
+				(alternate "QEI1_H0" input line)
+				(alternate "SEI1_RX" input line)
+				(alternate "SPI0_MOSI" bidirectional line)
+				(alternate "TRGM0_P_07" bidirectional line)
+				(alternate "UART1_TXD" output line)
+			)
+			(pin bidirectional line
+				(at 30.48 5.08 180)
+				(length 2.54)
+				(name "PA08"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO_A_08" bidirectional line)
+				(alternate "GPTMR0_COMP_1" output line)
+				(alternate "I2C2_SCL" bidirectional line)
+				(alternate "JTAG_TRST" input line)
+				(alternate "PWM0_FAULT_0" input line)
+				(alternate "PWM0_P_4" output line)
+				(alternate "SPI3_CS_2" bidirectional line)
+				(alternate "UART2_TXD" output line)
+			)
+			(pin bidirectional line
+				(at 30.48 2.54 180)
+				(length 2.54)
+				(name "PA09"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO_A_09" bidirectional line)
+				(alternate "GPTMR0_CAPT_1" input line)
+				(alternate "I2C2_SDA" bidirectional line)
+				(alternate "PWM0_FAULT_1" input line)
+				(alternate "PWM0_P_5" output line)
+				(alternate "SOC_REF0" output line)
+				(alternate "SPI3_CS_1" bidirectional line)
+				(alternate "UART2_RXD" input line)
+			)
+			(pin bidirectional line
+				(at 30.48 0 180)
+				(length 2.54)
+				(name "PA10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP_COMP_0" output line)
+				(alternate "GPIO_A_10" bidirectional line)
+				(alternate "GPTMR0_COMP_2" output line)
+				(alternate "PWM0_P_6" output line)
+				(alternate "PWM1_FAULT_0" input line)
+				(alternate "QEI1_A" input line)
+				(alternate "QEO0_A" output line)
+				(alternate "SEI1_DE" output line)
+				(alternate "SPI3_CS_0" bidirectional line)
+				(alternate "UART2_DE" output line)
+				(alternate "UART2_RTS" output line)
+			)
+			(pin bidirectional line
+				(at 30.48 -2.54 180)
+				(length 2.54)
+				(name "PA11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP_COMP_1" output line)
+				(alternate "EWDG0_RST" output line)
+				(alternate "GPIO_A_11" bidirectional line)
+				(alternate "PWM0_P_7" output line)
+				(alternate "PWM1_FAULT_1" input line)
+				(alternate "QEI1_B" input line)
+				(alternate "QEO0_B" output line)
+				(alternate "SEI1_CK" output line)
+				(alternate "SPI3_SCLK" bidirectional line)
+				(alternate "UART2_CTS" input line)
+			)
+			(pin bidirectional line
+				(at 30.48 -5.08 180)
+				(length 2.54)
+				(name "PA12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO_A_12" bidirectional line)
+				(alternate "I2C3_SDA" bidirectional line)
+				(alternate "PWM0_FAULT_0" input line)
+				(alternate "PWM0_P_0" output line)
+				(alternate "PWM1_FAULT_0" input line)
+				(alternate "QEI1_Z" input line)
+				(alternate "QEO0_Z" output line)
+				(alternate "RDC0_EXC_P" output line)
+				(alternate "SEI1_TX" output line)
+				(alternate "SPI3_MISO" bidirectional line)
+				(alternate "UART3_CTS" input line)
+			)
+			(pin bidirectional line
+				(at 30.48 -7.62 180)
+				(length 2.54)
+				(name "PA13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO_A_13" bidirectional line)
+				(alternate "GPTMR1_COMP_3" output line)
+				(alternate "I2C3_SCL" bidirectional line)
+				(alternate "PWM0_FAULT_1" input line)
+				(alternate "PWM0_P_1" output line)
+				(alternate "PWM1_FAULT_1" input line)
+				(alternate "QEI1_H0" input line)
+				(alternate "RDC0_EXC_N" output line)
+				(alternate "SEI1_RX" input line)
+				(alternate "SPI3_MOSI" bidirectional line)
+				(alternate "UART3_DE" output line)
+				(alternate "UART3_RTS" output line)
+			)
+			(pin bidirectional line
+				(at 30.48 -12.7 180)
+				(length 2.54)
+				(name "PA24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "57"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO_A_24" bidirectional line)
+				(alternate "GPTMR2_COMP_1" output line)
+				(alternate "I2C2_SCL" bidirectional line)
+				(alternate "PWM0_P_0" output line)
+				(alternate "PWM1_P_0" output line)
+				(alternate "QEI0_H1" input line)
+				(alternate "SPI1_CS_2" bidirectional line)
+				(alternate "TRGM0_P_00" bidirectional line)
+				(alternate "USB_DP" bidirectional line)
+				(alternate "XPI0_CA_CS1" output line)
+			)
+			(pin bidirectional line
+				(at 30.48 -15.24 180)
+				(length 2.54)
+				(name "PA25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "56"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO_A_25" bidirectional line)
+				(alternate "GPTMR2_CAPT_1" input line)
+				(alternate "I2C2_SDA" bidirectional line)
+				(alternate "PWM0_P_1" output line)
+				(alternate "PWM1_P_1" output line)
+				(alternate "QEI0_F" input line)
+				(alternate "SPI1_CS_1" bidirectional line)
+				(alternate "TRGM0_P_01" bidirectional line)
+				(alternate "USB_DM" bidirectional line)
+				(alternate "XPI0_CA_DQS" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 30.48 -17.78 180)
+				(length 2.54)
+				(name "PA26"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "55"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO_A_26" bidirectional line)
+				(alternate "GPTMR2_COMP_2" output line)
+				(alternate "PWM0_P_2" output line)
+				(alternate "PWM1_P_2" output line)
+				(alternate "QEI0_A" input line)
+				(alternate "QEO0_A" output line)
+				(alternate "SEI0_DE" output line)
+				(alternate "SPI1_CS_0" bidirectional line)
+				(alternate "SYSCTL_CLK_OBS_0" output line)
+				(alternate "TRGM0_P_02" bidirectional line)
+				(alternate "XPI0_CA_D_3" output line)
+			)
+			(pin bidirectional line
+				(at 30.48 -20.32 180)
+				(length 2.54)
+				(name "PA27"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "54"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO_A_27" bidirectional line)
+				(alternate "PWM0_P_3" output line)
+				(alternate "PWM1_P_3" output line)
+				(alternate "QEI0_B" input line)
+				(alternate "QEO0_B" output line)
+				(alternate "SEI0_CK" output line)
+				(alternate "SPI1_SCLK" bidirectional line)
+				(alternate "SYSCTL_CLK_OBS_1" output line)
+				(alternate "TRGM0_P_03" bidirectional line)
+				(alternate "XPI0_CA_SCLK" output line)
+			)
+			(pin bidirectional line
+				(at 30.48 -22.86 180)
+				(length 2.54)
+				(name "PA28"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "53"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO_A_28" bidirectional line)
+				(alternate "I2C3_SDA" bidirectional line)
+				(alternate "PWM0_P_4" output line)
+				(alternate "PWM1_P_4" output line)
+				(alternate "QEI0_Z" input line)
+				(alternate "QEO0_Z" output line)
+				(alternate "RDC0_EXC_P" output line)
+				(alternate "SEI0_TX" output line)
+				(alternate "SPI1_MISO" bidirectional line)
+				(alternate "SYSCTL_CLK_OBS_2" output line)
+				(alternate "TRGM0_P_04" bidirectional line)
+				(alternate "XPI0_CA_D_0" output line)
+			)
+			(pin bidirectional line
+				(at 30.48 -25.4 180)
+				(length 2.54)
+				(name "PA29"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "52"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO_A_29" bidirectional line)
+				(alternate "GPTMR3_COMP_3" output line)
+				(alternate "I2C3_SCL" bidirectional line)
+				(alternate "PWM0_P_5" output line)
+				(alternate "PWM1_P_5" output line)
+				(alternate "QEI0_H0" input line)
+				(alternate "RDC0_EXC_N" output line)
+				(alternate "SEI0_RX" input line)
+				(alternate "SPI1_MOSI" bidirectional line)
+				(alternate "SYSCTL_CLK_OBS_3" output line)
+				(alternate "TRGM0_P_05" bidirectional line)
+				(alternate "USB0_OC" input line)
+				(alternate "XPI0_CA_D_2" output line)
+			)
+			(pin bidirectional line
+				(at 30.48 -27.94 180)
+				(length 2.54)
+				(name "PA30"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "51"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO_A_30" bidirectional line)
+				(alternate "PWM0_P_6" output line)
+				(alternate "PWM1_P_6" output line)
+				(alternate "QEI0_H1" input line)
+				(alternate "SOC_REF0" output line)
+				(alternate "SPI1_DAT2" bidirectional line)
+				(alternate "TRGM0_P_06" bidirectional line)
+				(alternate "USB0_PWR" output line)
+				(alternate "XPI0_CA_D_1" output line)
+			)
+			(pin bidirectional line
+				(at 30.48 -30.48 180)
+				(length 2.54)
+				(name "PA31"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "50"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO_A_31" bidirectional line)
+				(alternate "GPTMR2_COMP_3" output line)
+				(alternate "PWM0_P_7" output line)
+				(alternate "PWM1_P_7" output line)
+				(alternate "QEI0_F" input line)
+				(alternate "SPI1_DAT3" bidirectional line)
+				(alternate "TRGM0_P_07" bidirectional line)
+				(alternate "USB0_ID" bidirectional line)
+				(alternate "XPI0_CA_CS0" output line)
+			)
+		)
+		(embedded_fonts no)
+	)
+)
