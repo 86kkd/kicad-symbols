@@ -352,6 +352,7 @@
 				(alternate "GPIO_B_12" bidirectional line)
 				(alternate "I2C3_SDA" bidirectional line)
 				(alternate "SPI2_MISO" bidirectional line)
+				(alternate "TRGM0_P_00" bidirectional line)
 				(alternate "UART3_CTS" input line)
 			)
 			(pin bidirectional line
@@ -378,6 +379,7 @@
 				(alternate "GPTMR1_COMP_3" output line)
 				(alternate "I2C3_SCL" bidirectional line)
 				(alternate "SPI2_MOSI" bidirectional line)
+				(alternate "TRGM0_P_01" bidirectional line)
 				(alternate "UART3_DE" output line)
 				(alternate "UART3_RTS" output line)
 			)
@@ -403,6 +405,7 @@
 				(alternate "CMP1_INN1" input line)
 				(alternate "GPIO_B_14" bidirectional line)
 				(alternate "SPI2_DAT2" bidirectional line)
+				(alternate "TRGM0_P_02" bidirectional line)
 				(alternate "UART3_RXD" input line)
 			)
 			(pin bidirectional line
@@ -428,6 +431,7 @@
 				(alternate "GPIO_B_15" bidirectional line)
 				(alternate "GPTMR0_COMP_3" output line)
 				(alternate "SPI2_DAT3" bidirectional line)
+				(alternate "TRGM0_P_03" bidirectional line)
 				(alternate "UART3_TXD" output line)
 			)
 			(pin power_in line
@@ -648,6 +652,7 @@
 				(alternate "GPIO_A_00" bidirectional line)
 				(alternate "GPTMR1_COMP_0" output line)
 				(alternate "SYSCTL_CLK_OBS_0" output line)
+				(alternate "TRGM0_P_00" bidirectional line)
 				(alternate "UART0_TXD" output line)
 			)
 			(pin bidirectional line
@@ -671,6 +676,7 @@
 				(alternate "GPIO_A_01" bidirectional line)
 				(alternate "GPTMR1_CAPT_0" input line)
 				(alternate "SYSCTL_CLK_OBS_1" output line)
+				(alternate "TRGM0_P_01" bidirectional line)
 				(alternate "UART0_RXD" input line)
 			)
 			(pin bidirectional line
@@ -697,6 +703,7 @@
 				(alternate "GPTMR1_COMP_1" output line)
 				(alternate "I2C0_SCL" bidirectional line)
 				(alternate "SYSCTL_CLK_OBS_2" output line)
+				(alternate "TRGM0_P_02" bidirectional line)
 				(alternate "UART0_DE" output line)
 				(alternate "UART0_RTS" output line)
 			)
@@ -725,6 +732,7 @@
 				(alternate "I2C0_SDA" bidirectional line)
 				(alternate "SPI3_CS_3" bidirectional line)
 				(alternate "SYSCTL_CLK_OBS_3" output line)
+				(alternate "TRGM0_P_03" bidirectional line)
 				(alternate "UART0_CTS" input line)
 			)
 			(pin bidirectional line
@@ -747,6 +755,7 @@
 				(alternate "GPIO_A_04" bidirectional line)
 				(alternate "JTAG_TDO" output line)
 				(alternate "SPI0_CS_0" bidirectional line)
+				(alternate "TRGM0_P_04" bidirectional line)
 				(alternate "UART1_CTS" input line)
 			)
 			(pin bidirectional line
@@ -770,6 +779,7 @@
 				(alternate "GPTMR1_COMP_2" output line)
 				(alternate "JTAG_TDI" input line)
 				(alternate "SPI0_SCLK" bidirectional line)
+				(alternate "TRGM0_P_05" bidirectional line)
 				(alternate "UART1_DE" output line)
 				(alternate "UART1_RTS" output line)
 			)
@@ -795,6 +805,7 @@
 				(alternate "I2C1_SDA" bidirectional line)
 				(alternate "JTAG_TCK" input line)
 				(alternate "SPI0_MISO" bidirectional line)
+				(alternate "TRGM0_P_06" bidirectional line)
 				(alternate "UART1_RXD" input line)
 			)
 			(pin bidirectional line
@@ -819,6 +830,7 @@
 				(alternate "I2C1_SCL" bidirectional line)
 				(alternate "JTAG_TMS" input line)
 				(alternate "SPI0_MOSI" bidirectional line)
+				(alternate "TRGM0_P_07" bidirectional line)
 				(alternate "UART1_TXD" output line)
 			)
 			(pin bidirectional line
@@ -913,6 +925,7 @@
 				(alternate "GPIO_A_24" bidirectional line)
 				(alternate "I2C2_SCL" bidirectional line)
 				(alternate "SPI1_CS_2" bidirectional line)
+				(alternate "TRGM0_P_00" bidirectional line)
 				(alternate "USB_DP" bidirectional line)
 				(alternate "XPI0_CA_CS1" output line)
 			)
@@ -936,6 +949,7 @@
 				(alternate "GPIO_A_25" bidirectional line)
 				(alternate "I2C2_SDA" bidirectional line)
 				(alternate "SPI1_CS_1" bidirectional line)
+				(alternate "TRGM0_P_01" bidirectional line)
 				(alternate "USB_DM" bidirectional line)
 				(alternate "XPI0_CA_DQS" bidirectional line)
 			)
@@ -959,7 +973,8 @@
 				(alternate "GPIO_A_26" bidirectional line)
 				(alternate "SPI1_CS_0" bidirectional line)
 				(alternate "SYSCTL_CLK_OBS_0" output line)
-				(alternate "XPI0_CA_D_3" output line)
+				(alternate "TRGM0_P_02" bidirectional line)
+				(alternate "XPI0_CA_D_3" bidirectional line)
 			)
 			(pin bidirectional line
 				(at 27.94 -17.78 180)
@@ -981,6 +996,7 @@
 				(alternate "GPIO_A_27" bidirectional line)
 				(alternate "SPI1_SCLK" bidirectional line)
 				(alternate "SYSCTL_CLK_OBS_1" output line)
+				(alternate "TRGM0_P_03" bidirectional line)
 				(alternate "XPI0_CA_SCLK" output line)
 			)
 			(pin bidirectional line
@@ -1004,7 +1020,8 @@
 				(alternate "I2C3_SDA" bidirectional line)
 				(alternate "SPI1_MISO" bidirectional line)
 				(alternate "SYSCTL_CLK_OBS_2" output line)
-				(alternate "XPI0_CA_D_0" output line)
+				(alternate "TRGM0_P_04" bidirectional line)
+				(alternate "XPI0_CA_D_0" bidirectional line)
 			)
 			(pin bidirectional line
 				(at 27.94 -22.86 180)
@@ -1027,8 +1044,9 @@
 				(alternate "I2C3_SCL" bidirectional line)
 				(alternate "SPI1_MOSI" bidirectional line)
 				(alternate "SYSCTL_CLK_OBS_3" output line)
+				(alternate "TRGM0_P_05" bidirectional line)
 				(alternate "USB0_OC" input line)
-				(alternate "XPI0_CA_D_2" output line)
+				(alternate "XPI0_CA_D_2" bidirectional line)
 			)
 			(pin bidirectional line
 				(at 27.94 -25.4 180)
@@ -1050,8 +1068,9 @@
 				(alternate "GPIO_A_30" bidirectional line)
 				(alternate "SOC_REF0" output line)
 				(alternate "SPI1_DAT2" bidirectional line)
+				(alternate "TRGM0_P_06" bidirectional line)
 				(alternate "USB0_PWR" output line)
-				(alternate "XPI0_CA_D_1" output line)
+				(alternate "XPI0_CA_D_1" bidirectional line)
 			)
 			(pin bidirectional line
 				(at 27.94 -27.94 180)
@@ -1072,6 +1091,7 @@
 				)
 				(alternate "GPIO_A_31" bidirectional line)
 				(alternate "SPI1_DAT3" bidirectional line)
+				(alternate "TRGM0_P_07" bidirectional line)
 				(alternate "USB0_ID" bidirectional line)
 				(alternate "XPI0_CA_CS0" output line)
 			)
