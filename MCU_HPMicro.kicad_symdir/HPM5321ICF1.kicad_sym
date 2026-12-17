@@ -1233,7 +1233,7 @@
 				(alternate "TRGM0_P_02" bidirectional line)
 				(alternate "UART6_DE" output line)
 				(alternate "UART6_RTS" output line)
-				(alternate "XPI0_CA_D_3" output line)
+				(alternate "XPI0_CA_D_3" bidirectional line)
 			)
 			(pin bidirectional line
 				(at 30.48 -20.32 180)
@@ -1282,7 +1282,7 @@
 				(alternate "SYSCTL_CLK_OBS_2" output line)
 				(alternate "TRGM0_P_04" bidirectional line)
 				(alternate "UART7_CTS" input line)
-				(alternate "XPI0_CA_D_0" output line)
+				(alternate "XPI0_CA_D_0" bidirectional line)
 			)
 			(pin bidirectional line
 				(at 30.48 -25.4 180)
@@ -1311,7 +1311,7 @@
 				(alternate "UART7_DE" output line)
 				(alternate "UART7_RTS" output line)
 				(alternate "USB0_OC" input line)
-				(alternate "XPI0_CA_D_2" output line)
+				(alternate "XPI0_CA_D_2" bidirectional line)
 			)
 			(pin bidirectional line
 				(at 30.48 -27.94 180)
@@ -1337,7 +1337,7 @@
 				(alternate "TRGM0_P_06" bidirectional line)
 				(alternate "UART7_RXD" input line)
 				(alternate "USB0_PWR" output line)
-				(alternate "XPI0_CA_D_1" output line)
+				(alternate "XPI0_CA_D_1" bidirectional line)
 			)
 			(pin bidirectional line
 				(at 30.48 -30.48 180)
